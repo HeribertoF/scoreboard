@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    background-color: #3498db;
+    
+}
+
+.container {
+    display: flex;
+;
+
+}
+
+.numDisplay{
+    background-color: black;
+    width: 100px;
+    height: 100px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    font-size: 35px;
+    color: white;
+}
+
+button{
+    margin: 5px;
+    padding: 10px;
+    background: none;
+    border: 2px solid white;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    flex-direction: row;
+}
